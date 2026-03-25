@@ -1,0 +1,62 @@
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.components-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.click-tracker, .color-changer {
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.buttons button, .color-buttons button {
+  padding: 12px 20px;
+  margin: 8px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Color Buttons */
+.red { background-color: #ff4d4d; color: white; }
+.blue { background-color: #4d94ff; color: white; }
+.green { background-color: #4dff4d; color: black; }
+.yellow { background-color: #ffd633; color: black; }
+.purple { background-color: #b34dff; color: white; }
+.reset { background-color: #666; color: white; }
+.random { 
+  background-color: #6e00ff; 
+  color: white; 
+  font-size: 16px;
+  padding: 12px 24px;
+}
+
+.info {
+  font-size: 14px;
+  color: #666;
+  margin-top: 15px;
+}
